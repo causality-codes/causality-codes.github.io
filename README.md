@@ -17,14 +17,6 @@ Software and processing codes for Kramers Kronig analysis and related phenomena.
 
 Equations use MathJax 3 from jsDelivr. Everything else is dependency-free.
 
-## Deploy
-
-Push to a repository, then enable Pages:
-
-    Settings → Pages → Source: deploy from branch → main → / (root)
-
-For a user site, name the repo `<username>.github.io` and it serves at the root.
-
 ## Adding a page
 
 Copy any algorithm page, then:
